@@ -9,3 +9,5 @@ Usamos o `sudo insmod probe.ko` para inserir o novo módulo no Kernel.
 Ao conectar e desconectar o ESP32 do notebook:
 
 ![image](https://github.com/carolsbraz/Hands-On-Linux/assets/48094755/4c5380b5-3cde-44c1-b8d9-18aa4f2f88e6)
+
+#Carol #Miguel #Fabrício
