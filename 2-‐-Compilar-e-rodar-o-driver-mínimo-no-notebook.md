@@ -20,6 +20,6 @@ Ao conectar e desconectar o ESP32 do notebook:
 
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
-Caroline: 
-Miguel: 
-Fabrício:
+* Caroline: 
+* Miguel: 
+* Fabrício:
