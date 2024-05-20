@@ -21,5 +21,5 @@ Ao conectar e desconectar o ESP32 do notebook:
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
 * Caroline: alterações e compilação do código após adicionar os ids, criar o módulo e inserir no kernel
-* Miguel: 
+* Miguel: Alterações no código e identificação do VendorID e ProductID.
 * Fabrício:
