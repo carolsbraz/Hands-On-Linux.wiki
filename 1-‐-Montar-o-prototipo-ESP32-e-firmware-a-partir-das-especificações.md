@@ -1,4 +1,4 @@
-## Montagem do protótipo
+# Montagem do protótipo
 
 Descrever o esquema de montagem indicando os pinos usados e fotos da montagem e interação com o monitor serial
 Descrever possiveis duvidas e soluções da atividade
