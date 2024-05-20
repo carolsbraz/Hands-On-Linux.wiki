@@ -20,7 +20,7 @@ A montagem dos componentes foi feita na protoboard seguindo as conexões abaixo:
 
 ![Diagrama de Montagem](https://drive.google.com/file/d/11wEpXv0hi5QnN7htcYk4tUoGJQq9k2J3/view?usp=sharing)
 
-_****_## Configuração do Arduino IDE
+## Configuração do Arduino IDE
 1. Certificamos de que o driver para ESP32 está instalado no seu sistema.
 2. Adicionamos o ESP32 à lista de placas no Arduino IDE indo em `Arquivo > Preferências` e inserindo o URL de gerenciamento de placas para o ESP32.
 3. Selecionamos a placa ESP32 em `Ferramentas > Placa`.
