@@ -16,7 +16,6 @@ A montagem dos componentes foi feita na protoboard seguindo as conexões abaixo:
 - **LED**: Conectamos o anodo (lado mais longo) do LED a um resistor de 330 Ohm. Conecte o outro lado do resistor ao GPIO 23 do ESP32. O catodo (lado mais curto) do LED vai diretamente ao GND (terra) do ESP32.
 - **LDR**: Conectamos um lado do LDR a 3.3V do ESP32 e o outro lado a um resistor de 10 kOhm. O outro lado do resistor foi conectado ao GND. Para leitura do LDR, conecte o ponto entre o LDR e o resistor ao GPIO 34 (entrada analógica) do ESP32.
 
-![Diagrama de Montagem]()
 ![WhatsApp Image 2024-05-20 at 11 28 32](https://github.com/carolsbraz/Hands-On-Linux/assets/77069743/b999bd02-20c9-4fa7-8947-7168de87da6f)
 
 ## Configuração do Arduino IDE
