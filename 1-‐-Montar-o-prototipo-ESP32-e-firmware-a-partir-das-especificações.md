@@ -1,7 +1,5 @@
 # Montagem do protótipo
 
-# Tutorial de Montagem e Teste do Protótipo SmartLamp com ESP32
-
 O tutorial descreve o processo de montagem e teste de um protótipo de lâmpada inteligente (SmartLamp) utilizando o microcontrolador ESP32, um LED e um sensor de luminosidade (LDR). O projeto foi desenvolvido e programado através do Arduino IDE, utilizando o arquivo `smartlamp.ino`.
 
 ## Materiais Necessários
