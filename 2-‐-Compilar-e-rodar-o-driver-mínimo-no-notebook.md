@@ -1,6 +1,6 @@
 # Descarregar o driver padrão do esp32
 
-Para verificar se o drive padrão está instalado, bucouse dentre os módulos instalados e utilizou-se o grep para filtrar buscando pelo nome do módulo. O comando final foi: `lsmod | grep cp210x`
+Para verificar se o drive padrão está instalado, buscou-se dentre os módulos instalados e utilizou-se o grep para filtrar buscando pelo nome do módulo. O comando final foi: `lsmod | grep cp210x`
 
 Como não estava instalado, usou-se o comando `sudo modprobe cp210x` para instalar o módulo.
 
