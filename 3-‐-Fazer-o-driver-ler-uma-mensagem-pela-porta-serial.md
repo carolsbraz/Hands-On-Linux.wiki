@@ -1,0 +1,3 @@
+Descreva a sua implementação.
+
+Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
