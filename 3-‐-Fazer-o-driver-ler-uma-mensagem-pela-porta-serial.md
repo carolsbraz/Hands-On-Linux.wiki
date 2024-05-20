@@ -2,7 +2,7 @@ Inicialmente, em sala, tentou-se realizar a leitura do conteúdo que estava no b
 
 ![ldrfuncionou](https://github.com/carolsbraz/Hands-On-Linux/assets/82911261/ac48e5aa-6456-4fa5-92ef-b9cafd41f7d4)
 
-O primeiro problema encontrado aqui foi trabalhar em baixo nível, já que era necessário ler byte a byte para conseguir ler mensagens recebidas. 
+O principal problema encontrado aqui foi trabalhar em baixo nível, já que era necessário ler byte a byte para conseguir ler mensagens recebidas. 
 
 Descreva a sua implementação.
 
