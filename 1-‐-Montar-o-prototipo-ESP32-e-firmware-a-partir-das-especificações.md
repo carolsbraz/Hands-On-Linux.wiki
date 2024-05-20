@@ -7,5 +7,5 @@ Descrever possiveis duvidas e soluções da atividade
 
 Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
 
-Elias:
-Mathias: 
+* Elias:
+* Mathias: 
