@@ -3,8 +3,3 @@ Descrição da pinagem no arquivo pinos.txt. ok
 wiki ok
 Readme ok.
 
-# Responsavel:
-
-* Elias
-
-
